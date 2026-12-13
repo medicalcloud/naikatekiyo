@@ -1,8 +1,8 @@
 # 内科摘要 原文・現代語訳
 
-明の薛己（立斎、1487〜1559）の『内科摘要』二巻の原文を、治験と方ごとの小さな単位に分け、資料間の異同（校異）・校訂、日本語訳を付けて、人にも機械にも読みやすい形にしたもの。
+明の薛己（立斎、1487〜1559）の『内科摘要』二巻の原文を、治験と方ごとの小さな単位に分け、資料間の異同（校異）・校訂、日本語訳・英訳を付けて、人にも機械にも読みやすい形にしたもの。
 
-全344単位について、句読点つきの原文、校異・校訂・注釈、日本語訳（原文の訳）がそろっている。英訳と解説はない。
+全344単位について、句読点つきの原文、校異・校訂・注釈、日本語訳・英訳（原文の訳）がそろっている。解説はない。
 
 ## 構成
 
@@ -12,6 +12,7 @@ NN/             篇（01〜12 巻上の一〜十二、13〜23 巻下の一〜十
   index.md      単位の一覧
   NNN.md        原文（句読点つき）＋校異・校訂・注釈
   NNN.ja.md     日本語訳：原文の訳
+  NNN.en.md     英訳：同じ内容の英語版
 ```
 
 - 篇は底本（中醫笈成）の順に 01〜23 の番号を付けた。篇の名は各篇の `index.md` にある。
@@ -31,7 +32,7 @@ NN/             篇（01〜12 巻上の一〜十二、13〜23 巻下の一〜十
 | title | 単位の題 |
 | punctuated | 原文に句読点があるか |
 
-訳のファイル（`.ja.md`）の頭には `unit` `chapter` `lang` `source`（対応する原文のファイル）`name` を付けている。
+訳のファイル（`.ja.md` `.en.md`）の頭には `unit` `chapter` `lang` `source`（対応する原文のファイル）`name` を付けている。
 
 ### 訳の書き方
 
@@ -40,6 +41,7 @@ NN/             篇（01〜12 巻上の一〜十二、13〜23 巻下の一〜十
 - 【校訂】【補】は訳の該当箇所に〔 〕で示した。【校異】は意味の変わるものだけ〔四庫本は…に作る〕で示した。
 - 訳語と表記は、傷寒論・金匱要略などと同じ方針である。
 - 訳は、原文から訳し直した独立の訳と突き合わせる再検討を2回行い、見つかった誤り（一回目25件、二回目9件）を直した。
+- 英訳は日本語訳と同じ単位・同じ段落で、原文から訳し、日本語訳で意味を確かめた。術語・方剤・生薬の英語は、原則としてこのプロジェクトの用語集に合わせた（方剤・生薬は各単位の初出に「ピンイン（読み; 英名）」）。英訳は2回のチェック（型の一斉点検、独立の訳・他の古典の英訳との照合）を経ている。
 
 ## 底本と、本文の補い・訂正
 
@@ -75,4 +77,4 @@ NN/             篇（01〜12 巻上の一〜十二、13〜23 巻下の一〜十
 
 ## English summary
 
-Structured edition of the *Neike zhaiyao* (*Essentials of Internal Medicine*) by Xue Ji (1487–1559), based on the Japanese Jōō 3 (1654) edition as transcribed by Zhongyi jicheng, divided into 344 units (case records and formulas), with textual notes collated against the Siku quanshu edition and Japanese translations. No English translation is included. Classical texts are in the public domain; new material is licensed under CC BY-SA 4.0. The translations were produced with an LLM and may contain errors; they are not medical advice.
+Structured edition of the *Neike zhaiyao* (*Essentials of Internal Medicine*) by Xue Ji (1487–1559), based on the Japanese Jōō 3 (1654) edition as transcribed by Zhongyi jicheng, divided into 344 units (case records and formulas), with textual notes collated against the Siku quanshu edition and Japanese and English translations. Classical texts are in the public domain; new material is licensed under CC BY-SA 4.0. The translations were produced with an LLM and may contain errors; they are not medical advice.
